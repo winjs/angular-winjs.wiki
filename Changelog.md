@@ -1,3 +1,7 @@
+# v4.3.0
+
+* Updated to support [WinJS 4.3](https://github.com/winjs/winjs/wiki/Changelog)
+
 # v4.0.0
 
 * Updated to support [WinJS](https://github.com/winjs/winjs/wiki/Changelog) 4.2 ([6cf3091](https://github.com/winjs/angular-winjs/commit/6cf30914fa214c8eb02ed7bb68b04094a3ce895d))
