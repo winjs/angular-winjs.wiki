@@ -1,3 +1,7 @@
+# v4.4.0
+
+* Updated to support [WinJS 4.4](https://github.com/winjs/winjs/wiki/Changelog)
+
 # v4.3.0
 
 * Updated to support [WinJS 4.3](https://github.com/winjs/winjs/wiki/Changelog)
